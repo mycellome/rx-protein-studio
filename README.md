@@ -13,6 +13,8 @@ Live: https://mycellome.github.io/rx-protein-studio/
 - **Click a feature** for its card. A variant's card has AlphaFold's confidence at that residue and AlphaMissense's score
   for that substitution. Double-click a feature to zoom to it.
 - **The address keeps the view**: `?id=P04637#120-160` opens TP53 at residues 120–160. **SVG** saves the view as a figure.
+- **Its DNA**: the protein's card opens the NCBI record that codes it in
+  [Sequence Studio](https://mycellome.github.io/rx-sequence-studio/); a variant's card opens its codon there.
 
 Nothing is installed and nothing is stored: the page asks UniProt's REST API and the AlphaFold Protein Structure
 Database directly from the browser, for the protein you open.
